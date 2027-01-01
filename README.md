@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/synora09/DSA-Journey/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/synora09/DSA-Journey/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/synora09/DSA-Journey/tree/master/0035-search-insert-position) |
 | [0128-longest-consecutive-sequence](https://github.com/synora09/DSA-Journey/tree/master/0128-longest-consecutive-sequence) |
@@ -12,6 +13,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/synora09/DSA-Journey/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/synora09/DSA-Journey/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/synora09/DSA-Journey/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/synora09/DSA-Journey/tree/master/0704-binary-search) |
